@@ -1,37 +1,37 @@
 {
   "title": "San Diego Renovation Permit & Cost Pulse",
   "edition": "2026 year to date",
-  "generated_at": "2026-11-16",
-  "city_source_last_modified": "2026-11-16",
-  "last_issue_date_in_analysis": "2026-11-16",
-  "relevant_unique_projects": 2541,
-  "project_category_observations": 4390,
-  "projects_with_elapsed_days": 2541,
-  "median_elapsed_calendar_days": 144,
+  "generated_at": "2026-11-24",
+  "city_source_last_modified": "2026-11-23",
+  "last_issue_date_in_analysis": "2026-11-22",
+  "relevant_unique_projects": 2586,
+  "project_category_observations": 4463,
+  "projects_with_elapsed_days": 2586,
+  "median_elapsed_calendar_days": 142,
   "categories": [
     {
       "category": "ADU",
-      "issued_projects": 1143,
-      "projects_with_elapsed_days": 1143,
-      "median_elapsed_calendar_days": 257,
-      "p25_elapsed_calendar_days": 147,
-      "p75_elapsed_calendar_days": 474
+      "issued_projects": 1166,
+      "projects_with_elapsed_days": 1166,
+      "median_elapsed_calendar_days": 255,
+      "p25_elapsed_calendar_days": 146,
+      "p75_elapsed_calendar_days": 467
     },
     {
       "category": "Kitchen",
-      "issued_projects": 633,
-      "projects_with_elapsed_days": 633,
+      "issued_projects": 640,
+      "projects_with_elapsed_days": 640,
       "median_elapsed_calendar_days": 71,
-      "p25_elapsed_calendar_days": 21,
+      "p25_elapsed_calendar_days": 20,
       "p75_elapsed_calendar_days": 175
     },
     {
       "category": "Bathroom",
-      "issued_projects": 1090,
-      "projects_with_elapsed_days": 1090,
+      "issued_projects": 1108,
+      "projects_with_elapsed_days": 1108,
       "median_elapsed_calendar_days": 57,
       "p25_elapsed_calendar_days": 7,
-      "p75_elapsed_calendar_days": 168
+      "p75_elapsed_calendar_days": 166
     },
     {
       "category": "Roofing",
@@ -43,11 +43,11 @@
     },
     {
       "category": "General remodel",
-      "issued_projects": 1435,
-      "projects_with_elapsed_days": 1435,
-      "median_elapsed_calendar_days": 74,
+      "issued_projects": 1460,
+      "projects_with_elapsed_days": 1460,
+      "median_elapsed_calendar_days": 73,
       "p25_elapsed_calendar_days": 13,
-      "p75_elapsed_calendar_days": 214
+      "p75_elapsed_calendar_days": 211
     }
   ],
   "monthly": [
@@ -304,17 +304,17 @@
     {
       "month": "2026-11",
       "category": "ADU",
-      "issued_projects": 45
+      "issued_projects": 68
     },
     {
       "month": "2026-11",
       "category": "Kitchen",
-      "issued_projects": 27
+      "issued_projects": 34
     },
     {
       "month": "2026-11",
       "category": "Bathroom",
-      "issued_projects": 49
+      "issued_projects": 67
     },
     {
       "month": "2026-11",
@@ -324,7 +324,7 @@
     {
       "month": "2026-11",
       "category": "General remodel",
-      "issued_projects": 62
+      "issued_projects": 87
     }
   ],
   "costs": [
